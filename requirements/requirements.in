@@ -1,0 +1,9 @@
+requests
+pyyaml
+pandas
+matplotlib
+pyarrow
+meteostat
+scikit-learn
+xgboost
+plotly
